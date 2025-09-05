@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Beispielvermessung – AR / 3D</title>
+  <style>
+    html,body{margin:0;padding:0;height:100%;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0b0c10;color:#e6e6e6}
+    .wrap{min-height:100vh;display:flex;align-items:center;justify-content:center}
+    .panel{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:center;padding:28px}
+    .btn{appearance:none;border:1px solid rgba(255,255,255,.12);padding:14px 18px;border-radius:14px;background:#161a23;color:#fff;
+         font-weight:600;cursor:pointer;transition:transform .06s ease, box-shadow .2s ease, opacity .2s ease;text-decoration:none}
+    .btn:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(0,0,0,.25)}
+    .btn:active{transform:translateY(0);opacity:.92}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="panel">
+      <!-- iOS: Quick Look -->
+      <a class="btn" rel="ar" href="https://usdz-ar-h1qq.vercel.app/assets/model.usdz" aria-label="In AR (iOS) öffnen">📱 In AR (iOS) anzeigen</a>
+      <!-- Desktop/Android: GLB -->
+      <a class="btn" href="https://usdz-ar-h1qq.vercel.app/assets/model.glb" target="_blank" aria-label="3D Ansicht öffnen">💻 3D-Ansicht (PC/Android)</a>
+    </div>
+  </div>
+</body>
+</html>
